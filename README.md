@@ -11,6 +11,14 @@ GitHub username: Amel-Tokic
 
 ---
 
+## Uvod
+
+Moje ime je Amel Tokić. 
+Živim u mjestu Puračić.
+Studen sam treće godine na fakultetu elektrotehnike u Tuzli.
+
+---
+
 ## Opis zadatka
 
 Cilj ovog zadatka je da uvježbate osnovne Git operacije:
